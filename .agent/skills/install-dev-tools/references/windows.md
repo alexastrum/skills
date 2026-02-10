@@ -58,6 +58,14 @@ pip show google-adk
 ```
 
 ### With DevTools (JS/TypeScript)
+
+Install Node.js via [nvm-windows](https://github.com/coreybutler/nvm-windows) if needed:
+```powershell
+# Download & run nvm-setup.exe from https://github.com/coreybutler/nvm-windows/releases
+nvm install lts
+nvm use lts
+```
+
 ```powershell
 npm install @google/adk @google/adk-devtools
 ```

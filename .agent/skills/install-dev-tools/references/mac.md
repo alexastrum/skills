@@ -64,6 +64,14 @@ pip show google-adk
 ```
 
 ### With DevTools (JS/TypeScript)
+
+Install Node.js via nvm if needed:
+```bash
+brew install nvm
+nvm install --lts
+nvm use --lts
+```
+
 ```bash
 npm install @google/adk @google/adk-devtools
 ```
